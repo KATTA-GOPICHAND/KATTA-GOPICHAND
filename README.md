@@ -1,76 +1,157 @@
-# Hi, I'm Katta Gopichand 👋
+<!-- ANIMATED HEADER -->
 
-### 💻 Computer Science Engineering Student | Python Programmer | Aspiring Software Developer
+<div align="center">
 
-I'm a Computer Science Engineering student passionate about programming, software development, and learning new technologies.
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,100:243B55&height=200&section=header&text=KATTA%20GOPICHAND&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Computer%20Science%20Engineering%20Student&descAlignY=55&descSize=18"/>
 
-- 🎓 Pursuing B.Tech in Computer Science and Engineering (2023–2027).
-- 🌱 Currently learning Python, SQL, and Data Structures.
-- 💻 Interested in Software Development and Problem Solving.
-- 🚀 Building projects to improve my technical skills.
-- 🎯 Goal: To become a skilled Software Developer.
-- 📍 Andhra Pradesh, India.
+<a href="https://git.io/typing-svg">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Hello%2C+I'm+Gopichand+%F0%9F%91%8B;Python+Programmer+%F0%9F%90%8D;Aspiring+Software+Developer+%F0%9F%92%BB;Always+Learning+New+Technologies+%F0%9F%9A%80" alt="Typing SVG"/>
+</a>
+
+</div>
 
 ---
 
-### 🛠️ Technical Skills
+<!-- ABOUT ME -->
+
+## 👨‍💻 About Me
+
+```yaml
+name: Katta Gopichand
+role: Computer Science Engineering Student
+location: Andhra Pradesh, India
+education: B.Tech CSE (2023 - 2027)
+
+interests:
+  - Python Programming
+  - Software Development
+  - Database Management
+  - Problem Solving
+  - Web Development
+
+currently_learning:
+  - Python
+  - SQL
+  - Data Structures
+  - Web Technologies
+
+engineering_goal: >
+  To become a skilled software developer by building
+  practical projects, learning new technologies,
+  and continuously improving my programming skills.
+```
+
+---
+
+## 🛠️ Tech Stack
+
+### 💻 Programming Languages
 
 <p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black"/>
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+<img src="https://skillicons.dev/icons?i=python,c"/>
+</p>
+
+### 🌐 Frontend Technologies
+
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,javascript"/>
+</p>
+
+### 🗄️ Database
+
+<p>
+<img src="https://skillicons.dev/icons?i=mysql"/>
 </p>
 
 ### 🔧 Tools & Technologies
 
 <p>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
+<img src="https://skillicons.dev/icons?i=github,vscode,git"/>
 </p>
 
 ---
 
-### 📂 My Projects
+## 🚀 Featured Projects
 
-**1. Student Management System**
-- Developed using Python and SQL.
-- Manage student records with Add, Update, Delete, and Search operations.
+### 📚 Student Management System
 
-**2. Vehicle Service Booking System**
-- Developed using Python, SQL, HTML, CSS, and JavaScript.
-- Allows customers to register and book vehicle service appointments.
+**Technologies:** Python, SQL
 
----
+- Developed an application to manage student records.
+- Implemented Add, Update, Delete, and Search operations.
+- Used SQL for storing and retrieving student information.
 
-### 🏆 Certifications
+### 🚗 Vehicle Service Booking System
 
-- NPTEL – Human Computer Interaction
-- Infosys – Python Programming
-- Infosys – C Programming
+**Technologies:** Python, SQL, HTML, CSS, JavaScript
 
----
-
-### 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight)
+- Developed a web-based vehicle service booking application.
+- Implemented customer registration and vehicle details.
+- Added appointment booking, updating, and cancellation features.
+- Managed customer and booking information using SQL.
 
 ---
 
-### 🤝 Connect With Me
+## 🏆 Certifications
 
-- 📧 Email: kattagopichand8@gmail.com
-- 💻 GitHub: https://github.com/YOUR_GITHUB_USERNAME
-- 🔗 LinkedIn: Add your LinkedIn profile URL here.
+- 🎓 NPTEL – Human Computer Interaction
+- 🐍 Infosys – Python Programming
+- 💻 Infosys – C Programming
 
 ---
 
-### 💡 Developer Quote
+## 📊 GitHub Statistics
 
-"Great things are done by a series of small things brought together."
+<div align="center">
 
-⭐ Thanks for visiting my profile!
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true"/>
+
+<br/>
+
+<img width="90%" src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true"/>
+
+</div>
+
+---
+
+## 🎯 Current Focus
+
+- 🐍 Improving Python programming skills.
+- 🗄️ Learning SQL and database management.
+- 🧠 Practicing Data Structures and Algorithms.
+- 💻 Developing practical software projects.
+- 🚀 Preparing for software developer opportunities.
+
+---
+
+## 🤝 Let's Connect
+
+<div align="center">
+
+<a href="mailto:kattagopichand8@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<a href="https://github.com/YOUR_USERNAME">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="YOUR_LINKEDIN_URL">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+### 💡 Developer Mindset
+
+*"Learning every day, building every day, growing every day."*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,100:243B55&height=100&section=footer"/>
+
+</div>
